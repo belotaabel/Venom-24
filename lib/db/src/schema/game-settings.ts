@@ -12,7 +12,7 @@ export const gameSettings = pgTable("game_settings", {
   maxCardsPerPlayer: numeric("max_cards_per_player", { precision: 3, scale: 0 }).notNull().default("10"),
   leaderboardCardPurchasePoints: numeric("leaderboard_card_purchase_points", { precision: 8, scale: 2 }).notNull().default("1.00"),
   leaderboardCardReleasePoints: numeric("leaderboard_card_release_points", { precision: 8, scale: 2 }).notNull().default("-1.00"),
-  leaderboardWinPoints: numeric("leaderboard_win_points", { precision: 8, scale: 2 }).notNull().default("1.00"),
+  leaderboardWinPoints: numeric("leaderboard_win_points", { precision: 8, scale: 2 }).notNull().default("5.00"),
   updatedAt: timestamp("updated_at", { withTimezone: true }).defaultNow().notNull(),
 });
 
